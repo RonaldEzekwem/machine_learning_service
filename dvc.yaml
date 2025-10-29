@@ -1,0 +1,9 @@
+stages:
+  preprocess:
+    cmd: python src/ml/data_processor.py
+    deps:
+    - data/raw/diabetes_dataset.csv
+    - src/ml/data_processor.py
+    outs:
+    - data/processed/test.csv
+    - data/processed/train.csv
