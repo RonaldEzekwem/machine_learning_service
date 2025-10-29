@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python src/ml/data_processor.py
+    deps:
+    - path: data/raw/diabetes_dataset.csv
+      hash: md5
+      md5: a190ccd0e6c59538f85ad6d76a5509b5
+      size: 14365521
+    - path: src/ml/data_processor.py
+      hash: md5
+      md5: e7d46a874b6c4542cec14c80767e3e80
+      size: 2375
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 86bd9b74fb9091498f2f9079752f4b34
+      size: 11414964
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 86450e9c26beb2e85f1f17c0f3876659
+      size: 45654570
